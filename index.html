@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AirSense Pro</title>
+<meta name="claude:search" content="Trang bán hàng bằng tiếng Việt cho AirSense Pro, máy giám sát chất lượng không khí trong nhà đo PM2.5, CO2, TVOC, nhiệt độ và độ ẩm. Có thư viện ảnh, bộ mô phỏng chỉ số, giỏ hàng, mã giảm giá, thanh toán thử và trợ lý hỏi đáp. Giao diện tông xanh lá thiên nhiên, giống một cửa hàng thiết bị nhà thông minh trực tuyến.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lexend:wght@500;600;700&display=swap">
+<style>
+/* Layout concept: mist-green canvas, large product photography, leaf-shaped image frames, flat sections divided by tone rather than cards. */
+:root{
+  --bg:#EDF4EA; --surface:#FFFFFF; --surface-2:#DFEBDB; --ink:#12281C; --muted:#475F4F; --line:#C9DCC5;
+  --btn:#1F7A3A; --btn-ink:#FFFFFF; --leaf:#3DB45F; --leaf-text:#1B6B34; --sky:#2D78D0; --navy:#14305E;
+  --danger:#B3362E; --shadow:0 10px 30px rgba(18,40,28,.10);
+  --f-display:'Lexend','Be Vietnam Pro',system-ui,sans-serif; --f-body:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --leafr:36px 10px 36px 10px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0B1810; --surface:#13261A; --surface-2:#1A3022; --ink:#E8F3EA; --muted:#A5BCAB; --line:#28402F;
+  --btn:#56C277; --btn-ink:#072012; --leaf:#56C277; --leaf-text:#7FDB9B; --sky:#6FAEF0; --navy:#BCD6FA;
+  --danger:#F08A82; --shadow:0 10px 30px rgba(0,0,0,.35); color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0B1810; --surface:#13261A; --surface-2:#1A3022; --ink:#E8F3EA; --muted:#A5BCAB; --line:#28402F;
+  --btn:#56C277; --btn-ink:#072012; --leaf:#56C277; --leaf-text:#7FDB9B; --sky:#6FAEF0; --navy:#BCD6FA;
+  --danger:#F08A82; --shadow:0 10px 30px rgba(0,0,0,.35); color-scheme:dark;}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--f-body);padding-block:0;padding-left:0;padding-right:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--surface)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--f-display);line-height:1.15;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(2rem,5.4vw,3.6rem);font-weight:700}
+h2{font-size:clamp(1.6rem,3.6vw,2.4rem);font-weight:600}
+h3{font-size:1.15rem;font-weight:600}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1160px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font:600 .78rem/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--leaf-text)}
+.muted{color:var(--muted)}
+.section{padding-block:clamp(48px,8vw,96px)}
+.section.alt{background:var(--surface-2)}
+.sec-head{display:grid;gap:12px;max-width:640px;margin-bottom:36px}
+.sec-head p{color:var(--muted)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;border:2px solid var(--btn);background:var(--btn);color:var(--btn-ink);font-weight:600;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.sm{min-height:38px;padding:0 16px;font-size:.92rem}
+.btn[disabled]{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}
+svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* announcement + header */
+.promo{background:var(--btn);color:var(--btn-ink);font-size:.9rem;text-align:center}
+.promo .wrap{padding-block:8px}
+.promo b{font-weight:600}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--surface);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 1.3rem/1 var(--f-display);color:var(--navy)}
+.brand em{font-style:italic;color:var(--sky);font-weight:600}
+nav.main{margin-left:auto;display:flex;gap:4px}
+nav.main a{padding:8px 12px;border-radius:999px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--muted)}
+nav.main a:hover{background:var(--surface-2);color:var(--ink)}
+.tools{display:flex;gap:8px;align-items:center}
+.icon-btn{position:relative;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center}
+.icon-btn:hover{background:var(--surface-2)}
+.badge{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--danger);color:#fff;font:600 .72rem/20px var(--f-body);text-align:center}
+.badge[hidden]{display:none}
+#menuBtn{display:none}
+@media (max-width:860px){
+  #menuBtn{display:grid}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;padding:8px max(16px,env(safe-area-inset-left,0px));margin:0;display:none}
+  nav.main.open{display:flex}
+  .tools{margin-left:auto}
+}
+
+/* hero */
+.hero{padding-block:clamp(28px,5vw,64px) clamp(36px,6vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero-copy{display:grid;gap:20px;min-width:0}
+.hero-copy .lead{font-size:1.12rem;color:var(--muted);max-width:34em}
+.price-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.price{font:700 2rem/1 var(--f-display);color:var(--leaf-text)}
+.was{color:var(--muted);text-decoration:line-through}
+.off{font-weight:600;font-size:.85rem;padding:4px 10px;border-radius:999px;background:var(--surface-2);color:var(--leaf-text)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:.88rem}
+.hero-img{border-radius:var(--leafr);overflow:hidden;box-shadow:var(--shadow);min-width:0;background:var(--surface-2)}
+.hero-img img{width:100%}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+
+.trust{border-block:1px solid var(--line);background:var(--surface)}
+.trust ul{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.trust li{display:flex;gap:12px;align-items:center;font-size:.93rem}
+.trust svg{color:var(--leaf-text);width:26px;height:26px}
+.trust b{display:block;font-weight:600}
+.trust span{color:var(--muted);font-size:.85rem}
+
+/* why */
+.why .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.bigstat{font:700 clamp(3rem,10vw,6rem)/1 var(--f-display);color:var(--leaf-text)}
+.bigstat small{font:500 1.1rem var(--f-body);color:var(--muted);margin-left:6px}
+.why p{color:var(--muted)}
+.src{font-size:.82rem;color:var(--muted);margin-top:10px}
+@media (max-width:760px){.why .wrap{grid-template-columns:1fr}}
+
+/* buy */
+.buy{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.gallery{display:grid;gap:12px;min-width:0}
+.stage{border-radius:var(--leafr);overflow:hidden;background:var(--surface);box-shadow:var(--shadow);aspect-ratio:1/1;display:grid;place-items:center}
+.stage img{width:100%;height:100%;object-fit:cover}
+.thumbs{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.thumbs button{padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;background:var(--surface);aspect-ratio:1/1}
+.thumbs button[aria-current="true"]{border-color:var(--btn)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.panel{display:grid;gap:18px;min-width:0}
+.panel .tag{display:inline-block;width:max-content;font-size:.82rem;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--surface-2);color:var(--leaf-text)}
+.opts{display:grid;gap:10px;border:0;padding:0;margin:0}
+.opts legend{font-weight:600;margin-bottom:8px;padding:0}
+.opt{display:flex;gap:12px;align-items:center;padding:14px 16px;border:2px solid var(--line);border-radius:16px;background:var(--surface);cursor:pointer}
+.opt:has(input:checked){border-color:var(--btn);background:var(--surface-2)}
+.opt input{accent-color:var(--btn);width:18px;height:18px;flex:none}
+.opt .t{flex:1;min-width:0}
+.opt .t b{display:block;font-weight:600}
+.opt .t span{font-size:.86rem;color:var(--muted)}
+.opt .p{font:600 1rem var(--f-display);text-align:right;white-space:nowrap}
+.opt .p s{display:block;font:400 .82rem var(--f-body);color:var(--muted)}
+.qty-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.qty{display:inline-flex;align-items:center;border:2px solid var(--line);border-radius:999px;background:var(--surface)}
+.qty button{width:42px;height:42px;border:0;background:none;border-radius:50%;font-size:1.2rem}
+.qty button:hover{background:var(--surface-2)}
+.qty output{min-width:36px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+.mini-list{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.93rem}
+.mini-list li{display:flex;gap:10px;align-items:flex-start}
+.mini-list svg{color:var(--leaf-text);margin-top:2px}
+@media (max-width:860px){.buy{grid-template-columns:1fr}}
+
+/* simulator */
+.sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center}
+.screen{background:#050B07;color:#fff;border-radius:34px;padding:22px;max-width:380px;margin-inline:auto;width:100%;box-shadow:var(--shadow);border:6px solid #F4F7F3}
+.ring{--c:#3DB45F;width:150px;height:150px;border-radius:50%;margin:6px auto 14px;border:5px solid var(--c);box-shadow:0 0 22px var(--c),inset 0 0 18px color-mix(in srgb,var(--c) 40%,transparent);display:grid;place-content:center;text-align:center;transition:.3s}
+.ring b{font:700 1.7rem/1.1 var(--f-display);color:var(--c)}
+.ring span{font-size:.9rem}
+.big{display:flex;align-items:baseline;justify-content:center;gap:8px;font-variant-numeric:tabular-nums}
+.big strong{font:700 3rem/1 var(--f-display)}
+.big small{color:#B8C7BC}
+.scale{position:relative;height:10px;border-radius:5px;margin:14px 0 18px;background:linear-gradient(90deg,#3DB45F 0 8%,#E5C53B 8% 22%,#E8832A 22% 40%,#D6453D 40% 72%,#8E3B6B 72%)}
+.scale i{position:absolute;top:-5px;width:6px;height:20px;border-radius:3px;background:#fff;box-shadow:0 0 0 2px #050B07;left:0;transition:left .2s}
+.readouts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;font-variant-numeric:tabular-nums}
+.readouts div{border-top:1px solid #26382D;padding-top:10px}
+.readouts small{display:block;color:#B8C7BC;font-size:.78rem}
+.readouts b{font:600 1.15rem var(--f-display)}
+.ctrl{display:grid;gap:20px}
+.slider label{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
+.slider output{font-variant-numeric:tabular-nums;color:var(--leaf-text)}
+input[type=range]{width:100%;accent-color:var(--btn);height:28px}
+.advice{padding:16px 18px;border-radius:16px;background:var(--surface);border:1px solid var(--line);font-size:.97rem}
+.advice b{display:block;margin-bottom:2px}
+@media (max-width:820px){.sim{grid-template-columns:1fr}}
+
+/* features */
+.sensors{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:36px}
+.sensor{padding:20px 16px;border-radius:20px;background:var(--surface);border:1px solid var(--line);display:grid;gap:8px;justify-items:start}
+.sensor svg{width:30px;height:30px;color:var(--leaf-text)}
+.sensor b{font:600 1.05rem var(--f-display)}
+.sensor span{font-size:.86rem;color:var(--muted)}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.feat figure{margin:0;border-radius:var(--leafr);overflow:hidden;box-shadow:var(--shadow);background:var(--surface)}
+.feat figure.r2{border-radius:10px 36px 10px 36px}
+@media (max-width:700px){.feat{grid-template-columns:1fr}}
+
+/* app */
+.app{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
+.app figure{margin:0;max-width:300px;margin-inline:auto}
+.app figure img{border-radius:34px;box-shadow:var(--shadow)}
+.flist{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:18px}
+.flist li{display:grid;grid-template-columns:44px 1fr;gap:14px}
+.flist .ic{width:44px;height:44px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;color:var(--leaf-text)}
+.flist b{display:block;font-weight:600}
+.flist span{color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.app{grid-template-columns:1fr}}
+
+/* family */
+.fam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.fam .photo{border-radius:var(--leafr);overflow:hidden;box-shadow:var(--shadow)}
+.who{display:grid;gap:14px;margin:22px 0}
+.who div{display:flex;gap:14px;align-items:center}
+.who img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--surface)}
+.who b{display:block;font-weight:600}
+.who span{font-size:.92rem;color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted);border-left:3px solid var(--leaf);padding-left:12px}
+@media (max-width:760px){.fam{grid-template-columns:1fr}}
+
+/* specs + compare */
+.specs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr);gap:clamp(24px,5vw,56px);align-items:start}
+.tbl{width:100%;border-collapse:collapse;background:var(--surface);border-radius:16px;overflow:hidden}
+.tbl th,.tbl td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;font-size:.95rem}
+.tbl tr:last-child th,.tbl tr:last-child td{border-bottom:0}
+.tbl th{font-weight:600;width:38%}
+.scroll-x{overflow-x:auto;border-radius:16px}
+.cmp th:first-child{width:28%}
+.cmp thead th{background:var(--surface-2);font-family:var(--f-display)}
+.cmp td.me,.cmp thead th.me{background:color-mix(in srgb,var(--leaf) 16%,var(--surface))}
+.cmp .y{color:var(--leaf-text);font-weight:600}
+.cmp .n{color:var(--muted)}
+.specs figure{margin:0;border-radius:var(--leafr);overflow:hidden;box-shadow:var(--shadow)}
+@media (max-width:760px){.specs{grid-template-columns:1fr}}
+
+/* faq */
+.faq{display:grid;gap:10px;max-width:820px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 20px}
+summary{cursor:pointer;padding:16px 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:500 1.4rem/1 var(--f-display);color:var(--leaf-text)}
+details[open] summary::after{content:"\2212"}
+details p{padding-bottom:16px;color:var(--muted)}
+
+/* final cta + footer */
+.final{background:var(--btn);color:var(--btn-ink)}
+.final .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.final h2{max-width:20em}
+.final .btn{background:var(--btn-ink);color:var(--btn);border-color:var(--btn-ink)}
+footer{background:var(--surface);border-top:1px solid var(--line);padding-block:40px calc(28px + env(safe-area-inset-bottom,0px))}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px}
+.foot h3{font-size:.95rem;margin-bottom:10px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:.92rem;color:var(--muted)}
+.foot a{text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.news{display:flex;gap:8px;margin-top:10px}
+.news input{flex:1;min-width:0}
+.fine{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}
+@media (max-width:820px){.foot{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.foot{grid-template-columns:1fr}}
+
+/* forms */
+.field{display:grid;gap:6px}
+.field label{font-weight:600;font-size:.9rem}
+input[type=text],input[type=tel],input[type=email],select,textarea{width:100%;min-height:44px;padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:var(--surface);color:var(--ink);font:inherit}
+input:focus,select:focus,textarea:focus{border-color:var(--btn);outline:none}
+.err{color:var(--danger);font-size:.82rem;min-height:1em}
+
+/* drawer + modal */
+.veil{position:fixed;inset:0;background:rgba(5,15,9,.55);z-index:80;opacity:0;pointer-events:none;transition:opacity .2s}
+.veil.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);z-index:90;background:var(--surface);display:flex;flex-direction:column;transform:translateX(105%);transition:transform .25s;box-shadow:-10px 0 40px rgba(0,0,0,.25);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.drawer.on{transform:none}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--line);padding-right:max(20px,env(safe-area-inset-right,0px))}
+.db{flex:1;overflow:auto;padding:16px 20px;padding-right:max(20px,env(safe-area-inset-right,0px));display:grid;gap:14px;align-content:start}
+.df{padding:16px 20px;padding-right:max(20px,env(safe-area-inset-right,0px));border-top:1px solid var(--line);display:grid;gap:10px;background:var(--surface)}
+.line{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center}
+.line .th{width:64px;height:64px;border-radius:12px;background:var(--surface-2);overflow:hidden;display:grid;place-items:center;color:var(--leaf-text)}
+.line .th img{width:100%;height:100%;object-fit:cover}
+.line b{display:block;font-weight:600;font-size:.95rem}
+.line .qty button{width:32px;height:32px}
+.line .qty{margin-top:4px}
+.line .rm{border:0;background:none;color:var(--muted);font-size:.82rem;text-decoration:underline;display:block;margin-left:auto;margin-top:4px}
+.line .lp{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.sum{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}
+.sum.total{font:700 1.2rem var(--f-display)}
+.coupon{display:flex;gap:8px}
+.coupon input{flex:1;min-width:0;text-transform:uppercase}
+.hint{font-size:.82rem;color:var(--muted)}
+.hint.ok{color:var(--leaf-text)}
+.ups{display:grid;gap:8px;padding-top:6px}
+.ups h4{margin:0;font:600 .9rem var(--f-display)}
+.up{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 12px;border:1px dashed var(--line);border-radius:12px;font-size:.88rem}
+.empty{text-align:center;padding:40px 10px;color:var(--muted);display:grid;gap:14px;justify-items:center}
+.modal{position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.modal.on{display:grid}
+.sheet{position:relative;z-index:101;background:var(--surface);border-radius:24px;width:min(860px,100%);max-height:100%;overflow:auto;box-shadow:var(--shadow)}
+.sheet-h{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;border-bottom:1px solid var(--line)}
+.co{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;padding:24px}
+.co form{display:grid;gap:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pay{display:grid;gap:8px;border:0;padding:0;margin:0}
+.pay legend{font-weight:600;font-size:.9rem;margin-bottom:6px;padding:0}
+.demo-note{padding:10px 14px;border-radius:12px;background:var(--surface-2);font-size:.85rem}
+.recap{background:var(--bg);border-radius:16px;padding:18px;display:grid;gap:10px;align-content:start}
+.done{padding:40px 24px;text-align:center;display:grid;gap:14px;justify-items:center}
+.done .ok{width:64px;height:64px;border-radius:50%;background:var(--surface-2);color:var(--leaf-text);display:grid;place-items:center}
+.done .ok svg{width:32px;height:32px}
+.code{font:600 1.2rem var(--f-display);padding:8px 16px;border-radius:10px;background:var(--surface-2);letter-spacing:.04em}
+@media (max-width:720px){.co{grid-template-columns:1fr;padding:18px}.two{grid-template-columns:1fr}}
+
+/* chat + toast */
+.chat-fab{position:fixed;z-index:70;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;align-items:center;min-height:52px;padding:0 20px;border-radius:999px;border:0;background:var(--navy);color:var(--surface);font-weight:600;box-shadow:var(--shadow)}
+:root[data-theme="dark"] .chat-fab{color:#0B1810}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .chat-fab{color:#0B1810}}
+.chat{position:fixed;z-index:95;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));width:min(370px,calc(100% - 32px));height:min(520px,calc(100% - 32px - env(safe-area-inset-top,0px)));background:var(--surface);border-radius:22px;box-shadow:0 18px 50px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden;border:1px solid var(--line)}
+.chat.on{display:flex}
+.chat-h{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:var(--btn);color:var(--btn-ink)}
+.chat-h small{display:block;opacity:.85;font-size:.78rem}
+.chat-h button{background:none;border:0;color:inherit}
+.msgs{flex:1;overflow:auto;padding:14px;display:grid;gap:10px;align-content:start}
+.m{max-width:86%;padding:10px 14px;border-radius:16px;font-size:.92rem;white-space:pre-line}
+.m.bot{background:var(--surface-2);border-bottom-left-radius:4px}
+.m.me{background:var(--btn);color:var(--btn-ink);justify-self:end;border-bottom-right-radius:4px}
+.quick{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}
+.quick button{padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:.82rem}
+.quick button:hover{background:var(--surface-2)}
+.chat form{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+.chat form input{flex:1;min-width:0}
+.toast{position:fixed;z-index:120;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:999px;font-size:.92rem;opacity:0;pointer-events:none;transition:.25s;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h8.7a1 1 0 0 0 1-.8L20 8H6"/><circle cx="9" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></symbol>
+    <symbol id="i-return" viewBox="0 0 24 24"><path d="M4 9h11a5 5 0 0 1 0 10H8"/><path d="M8 5L4 9l4 4"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+    <symbol id="i-dust" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="4.5" r="1.3"/><circle cx="12" cy="19.5" r="1.3"/><circle cx="4.5" cy="12" r="1.3"/><circle cx="19.5" cy="12" r="1.3"/><circle cx="6.7" cy="6.7" r="1.1"/><circle cx="17.3" cy="17.3" r="1.1"/><circle cx="17.3" cy="6.7" r="1.1"/><circle cx="6.7" cy="17.3" r="1.1"/></symbol>
+    <symbol id="i-co2" viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 7 8.8 4.6 4.6 0 0 0 7 18z"/></symbol>
+    <symbol id="i-temp" viewBox="0 0 24 24"><path d="M10 14.5V5a2 2 0 1 1 4 0v9.5a4 4 0 1 1-4 0z"/><path d="M12 9v7"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3.5s6 6.2 6 10.5a6 6 0 0 1-12 0c0-4.3 6-10.5 6-10.5z"/></symbol>
+    <symbol id="i-mol" viewBox="0 0 24 24"><circle cx="6" cy="17" r="2.4"/><circle cx="18" cy="17" r="2.4"/><circle cx="12" cy="6" r="2.4"/><path d="M8.2 15.8L10.8 8M15.8 15.8L13.2 8M8.4 17h7.2"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 1 1 12 0v6l1.5 2h-15z"/><path d="M10 21h4"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM8.5 12h7M8.5 16h5"/></symbol>
+    <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 9h11a3 3 0 1 0-3-3M3 15h15a3 3 0 1 1-3 3M3 12h7"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 15-14 0 10-5 15-13 15"/><path d="M5 19c3-5 6-8 10-10"/></symbol>
+  </defs>
+</svg>
+
+<div class="promo"><div class="wrap">Miễn phí vận chuyển đơn từ <b>1.000.000đ</b> · Nhập mã <b>AIR10</b> giảm thêm 10%</div></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#dau-trang" aria-label="AirSense Pro, về đầu trang">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 29C8 15 17 7 33 6c-.5 15-8 24-21 24z" fill="#3DB45F"/><path d="M10 29c5-9 11-14 19-18" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M4 33c6-4 11 3 17-1s9-2 15-5" stroke="#2D78D0" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+      <span>AirSense <em>Pro</em></span>
+    </a>
+    <nav class="main" id="nav" aria-label="Điều hướng chính">
+      <a href="#mua-ngay">Sản phẩm</a>
+      <a href="#thu-nghiem">Dùng thử</a>
+      <a href="#tinh-nang">Tính năng</a>
+      <a href="#ung-dung">Ứng dụng</a>
+      <a href="#thong-so">Thông số</a>
+      <a href="#so-sanh">So sánh</a>
+      <a href="#hoi-dap">Hỏi đáp</a>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" id="themeBtn" aria-label="Đổi giao diện sáng tối"><svg class="i"><use href="#i-moon"/></svg></button>
+      <button class="icon-btn" id="cartBtn" aria-label="Mở giỏ hàng"><svg class="i"><use href="#i-cart"/></svg><span class="badge" id="cartCount" hidden>0</span></button>
+      <button class="icon-btn" id="menuBtn" aria-label="Mở menu" aria-expanded="false" aria-controls="nav"><svg class="i"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="dau-trang">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow">Máy giám sát chất lượng không khí thông minh</span>
+      <h1>Không khí trong lành, nhìn thấy ngay trên bàn của bạn</h1>
+      <p class="lead">AirSense Pro đo bụi mịn PM2.5, CO₂, TVOC, nhiệt độ và độ ẩm trong nhà, rồi báo về ứng dụng tiếng Việt để bạn biết lúc nào cần mở cửa, bật máy lọc hay nghỉ ngơi.</p>
+      <div class="price-row"><span class="price">1.290.000đ</span><span class="was">1.690.000đ</span><span class="off">Giảm 24%</span></div>
+      <div class="cta-row">
+        <button class="btn" id="heroBuy" type="button">Mua ngay</button>
+        <a class="btn ghost" href="#thu-nghiem">Thử mô phỏng chỉ số</a>
+      </div>
+      <ul class="chips"><li>5 chỉ số trong 1 máy</li><li>8,5 × 8,5 cm</li><li>Pin tới 1 năm*</li><li>Ứng dụng tiếng Việt</li></ul>
+    </div>
+    <div class="hero-img"><img src="img/hero.webp" width="1100" height="940" alt="Máy AirSense Pro đặt trên bàn gỗ, hiển thị chỉ số PM2.5 12, CO2 620, 26 độ C, độ ẩm 58%, bên cạnh là ứng dụng trên điện thoại"></div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap"><ul>
+    <li><svg class="i"><use href="#i-truck"/></svg><div><b>Giao hàng toàn quốc</b><span>Miễn phí từ 1.000.000đ</span></div></li>
+    <li><svg class="i"><use href="#i-shield"/></svg><div><b>Bảo hành 12 tháng</b><span>Lỗi do nhà sản xuất</span></div></li>
+    <li><svg class="i"><use href="#i-return"/></svg><div><b>Đổi trả trong 7 ngày</b><span>Nếu máy lỗi khi nhận hàng</span></div></li>
+    <li><svg class="i"><use href="#i-chat"/></svg><div><b>Tư vấn cài đặt</b><span>Trợ lý trả lời ngay trên trang</span></div></li>
+  </ul></div>
+</div>
+
+<section class="section why">
+  <div class="wrap">
+    <div>
+      <div class="bigstat">47–48<small>µg/m³</small></div>
+      <p class="src">PM2.5 trung bình năm của Hà Nội giai đoạn 2023–2025, theo Cục Môi trường (qua VietnamPlus).</p>
+    </div>
+    <div style="display:grid;gap:14px">
+      <span class="eyebrow">Vì sao cần đo trong nhà</span>
+      <h2>Số liệu ngoài trời không cho bạn biết phòng của mình thế nào</h2>
+      <p>Mức này cao gấp 1,5–2 lần giới hạn quy chuẩn, và khoảng một phần ba số ngày trong năm vượt giới hạn trung bình 24 giờ. Nhưng đó là số đo ở trạm quan trắc. Phòng ngủ, phòng học hay văn phòng của bạn có thể khác, nhất là khi đóng kín cửa lâu và CO₂ tăng dần. AirSense Pro cho bạn con số của chính căn phòng bạn đang ngồi.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="mua-ngay">
+  <div class="wrap">
+    <div class="buy">
+      <div class="gallery">
+        <div class="stage"><img id="stageImg" src="img/hero.webp" width="1100" height="940" alt="Máy AirSense Pro và ứng dụng trên điện thoại"></div>
+        <div class="thumbs" id="thumbs" role="group" aria-label="Chọn ảnh sản phẩm"></div>
+      </div>
+      <div class="panel">
+        <span class="tag">Đang có hàng · Màu trắng</span>
+        <h2>AirSense Pro</h2>
+        <p class="muted">Máy giám sát chất lượng không khí thông minh: đo đa chỉ số, màn hình LED sắc nét, kết nối WiFi và ứng dụng tiếng Việt.</p>
+        <fieldset class="opts">
+          <legend>Chọn gói</legend>
+          <label class="opt"><input type="radio" name="sku" value="p1" checked><span class="t"><b>1 máy AirSense Pro</b><span>Cho một phòng ngủ hoặc bàn làm việc</span></span><span class="p">1.290.000đ<s>1.690.000đ</s></span></label>
+          <label class="opt"><input type="radio" name="sku" value="p2"><span class="t"><b>Combo 2 máy</b><span>Phòng khách và phòng ngủ, tiết kiệm hơn</span></span><span class="p">2.390.000đ<s>3.380.000đ</s></span></label>
+        </fieldset>
+        <div class="qty-row">
+          <div class="qty" role="group" aria-label="Số lượng"><button type="button" id="qMinus" aria-label="Giảm">−</button><output id="qVal" aria-live="polite">1</output><button type="button" id="qPlus" aria-label="Tăng">+</button></div>
+          <button class="btn" id="addBtn" type="button"><svg class="i"><use href="#i-cart"/></svg>Thêm vào giỏ</button>
+          <button class="btn ghost" id="buyNow" type="button">Mua ngay</button>
+        </div>
+        <ul class="mini-list">
+          <li><svg class="i"><use href="#i-check"/></svg>Đo cùng lúc PM2.5, CO₂, TVOC, nhiệt độ, độ ẩm</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Cảnh báo tức thì và gợi ý hành động trên điện thoại</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Lưu dữ liệu theo ngày và theo tháng để xem xu hướng</li>
+        </ul>
+        <p class="hint">Dùng mã <b>AIR10</b> trong giỏ hàng để giảm 10%.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="thu-nghiem">
+  <div class="wrap sim">
+    <div class="screen" aria-live="polite">
+      <div class="ring" id="ring"><b id="stTxt">Tốt</b><span id="stSub">Không khí tốt</span></div>
+      <div class="big"><span>PM2.5</span><strong id="oPm">12</strong><small>µg/m³</small></div>
+      <div class="scale"><i id="mark"></i></div>
+      <div class="readouts">
+        <div><small>CO₂ (ppm)</small><b id="oCo">620</b></div>
+        <div><small>Nhiệt độ</small><b>26°C</b></div>
+        <div><small>Độ ẩm</small><b>58%</b></div>
+      </div>
+    </div>
+    <div class="ctrl">
+      <div style="display:grid;gap:12px">
+        <span class="eyebrow">Dùng thử trên trang</span>
+        <h2>Kéo thanh trượt, xem máy phản ứng ra sao</h2>
+        <p class="muted">Mô phỏng minh họa để bạn hình dung cách AirSense Pro đổi trạng thái và đưa ra lời khuyên. Đây không phải số đo thật.</p>
+      </div>
+      <div class="slider"><label for="pm">Bụi mịn PM2.5 <output id="pmV">12 µg/m³</output></label><input type="range" id="pm" min="0" max="300" value="12"></div>
+      <div class="slider"><label for="co">CO₂ <output id="coV">620 ppm</output></label><input type="range" id="co" min="400" max="2500" step="10" value="620"></div>
+      <div class="advice"><b id="advT">Gợi ý</b><span id="advD"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="tinh-nang">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Tính năng</span><h2>Một chiếc máy nhỏ, đủ chỉ số để quyết định</h2><p>Đặt trên bàn, cắm WiFi, mở ứng dụng. Không cần lắp đặt phức tạp.</p></div>
+    <div class="sensors">
+      <div class="sensor"><svg class="i"><use href="#i-dust"/></svg><b>PM2.5</b><span>Bụi mịn</span></div>
+      <div class="sensor"><svg class="i"><use href="#i-co2"/></svg><b>CO₂</b><span>Độ ngột ngạt của phòng</span></div>
+      <div class="sensor"><svg class="i"><use href="#i-mol"/></svg><b>TVOC</b><span>Hợp chất hữu cơ bay hơi</span></div>
+      <div class="sensor"><svg class="i"><use href="#i-temp"/></svg><b>Nhiệt độ</b><span>Theo từng thời điểm</span></div>
+      <div class="sensor"><svg class="i"><use href="#i-drop"/></svg><b>Độ ẩm</b><span>Tránh nồm, tránh khô</span></div>
+    </div>
+    <div class="feat">
+      <figure><img src="img/g-sensors.webp" width="610" height="606" alt="AirSense Pro với năm chỉ số PM2.5, CO2, nhiệt độ, độ ẩm và TVOC" loading="lazy"></figure>
+      <figure class="r2"><img src="img/g-dark.webp" width="644" height="606" alt="Biểu tượng các chỉ số đo và máy AirSense Pro nhìn nghiêng" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="ung-dung">
+  <div class="wrap app">
+    <figure><img src="img/app-phone.webp" width="380" height="770" alt="Ứng dụng AirSense Pro hiển thị trạng thái Không khí tốt và biểu đồ chất lượng không khí" loading="lazy"></figure>
+    <div>
+      <span class="eyebrow">Ứng dụng tiếng Việt</span>
+      <h2 style="margin-top:12px">Theo dõi, lưu trữ và nhận cảnh báo ngay trên điện thoại</h2>
+      <ul class="flist">
+        <li><span class="ic"><svg class="i"><use href="#i-bell"/></svg></span><div><b>Cảnh báo chất lượng không khí</b><span>Báo khi chỉ số vượt ngưỡng để bạn xử lý kịp thời.</span></div></li>
+        <li><span class="ic"><svg class="i"><use href="#i-clip"/></svg></span><div><b>Lưu trữ dữ liệu theo ngày, theo tháng</b><span>Xem biểu đồ 1 giờ, 1 ngày, 1 tuần, 1 tháng và lịch sử đo.</span></div></li>
+        <li><span class="ic"><svg class="i"><use href="#i-wind"/></svg></span><div><b>Đề xuất hành động</b><span>Gợi ý thông gió, bật lọc khí tùy chỉ số hiện tại.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap fam">
+    <div class="photo"><img src="img/cat.webp" width="582" height="342" alt="Máy AirSense Pro trên bàn gỗ cạnh một chú mèo đang ngủ" loading="lazy"></div>
+    <div>
+      <span class="eyebrow">Cho cả nhà</span>
+      <h2 style="margin-top:12px">Quan tâm đến không khí của những người bạn thương</h2>
+      <div class="who">
+        <div><img src="img/baby.webp" width="129" height="139" alt="Em bé" loading="lazy"><p><b>Trẻ nhỏ</b><span>Biết khi nào phòng bí, bụi cao để thông gió sớm.</span></p></div>
+        <div><img src="img/elder.webp" width="137" height="139" alt="Hai người lớn tuổi" loading="lazy"><p><b>Người lớn tuổi</b><span>Theo dõi nhiệt độ, độ ẩm và bụi trong phòng sinh hoạt.</span></p></div>
+        <div><img src="img/woman.webp" width="134" height="135" alt="Người phụ nữ đeo khẩu trang" loading="lazy"><p><b>Người nhạy cảm với bụi</b><span>Chủ động hơn vào những ngày ô nhiễm.</span></p></div>
+      </div>
+      <p class="note">AirSense Pro là thiết bị đo và cảnh báo môi trường, không phải thiết bị y tế và không dùng để chẩn đoán hay điều trị bệnh.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="thong-so">
+  <div class="wrap specs">
+    <div>
+      <div class="sec-head"><span class="eyebrow">Thông số</span><h2>Nhỏ gọn, hiện đại, đặt đâu cũng hợp</h2></div>
+      <table class="tbl">
+        <tbody>
+          <tr><th>Kích thước</th><td>8,5 × 8,5 cm</td></tr>
+          <tr><th>Chỉ số đo</th><td>PM2.5, CO₂, TVOC, nhiệt độ, độ ẩm</td></tr>
+          <tr><th>Màn hình</th><td>LED sắc nét, thang màu từ tốt đến xấu</td></tr>
+          <tr><th>Kết nối</th><td>WiFi ổn định, ứng dụng tiếng Việt</td></tr>
+          <tr><th>Pin</th><td>Lên đến 1 năm*</td></tr>
+          <tr><th>Màu sắc</th><td>Trắng</td></tr>
+          <tr><th>Bảo hành</th><td>12 tháng</td></tr>
+        </tbody>
+      </table>
+      <p class="src">* Thời lượng pin phụ thuộc cách dùng và tần suất kết nối WiFi.</p>
+    </div>
+    <figure><img src="img/g-size.webp" width="582" height="606" alt="Máy AirSense Pro với kích thước 8,5 cm nhân 8,5 cm" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="section alt" id="so-sanh">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">So sánh</span><h2>AirSense Pro khác gì so với các lựa chọn khác</h2><p>So sánh theo nhóm sản phẩm phổ biến, không nêu thương hiệu cụ thể.</p></div>
+    <div class="scroll-x">
+    <table class="tbl cmp">
+      <thead><tr><th></th><th class="me">AirSense Pro</th><th>Máy đo bụi cơ bản</th><th>Ứng dụng AQI ngoài trời</th></tr></thead>
+      <tbody>
+        <tr><th>Đo ngay trong phòng bạn</th><td class="me y">Có</td><td class="y">Có</td><td class="n">Không, lấy số từ trạm</td></tr>
+        <tr><th>PM2.5</th><td class="me y">Có</td><td class="y">Có</td><td class="n">Theo trạm gần nhất</td></tr>
+        <tr><th>CO₂ và TVOC</th><td class="me y">Có</td><td class="n">Thường không</td><td class="n">Không</td></tr>
+        <tr><th>Nhiệt độ và độ ẩm</th><td class="me y">Có</td><td class="n">Tùy loại</td><td class="n">Không</td></tr>
+        <tr><th>Lịch sử, biểu đồ</th><td class="me y">Ngày, tháng</td><td class="n">Thường không</td><td class="n">Ngoài trời</td></tr>
+        <tr><th>Cảnh báo và gợi ý hành động</th><td class="me y">Có</td><td class="n">Cơ bản</td><td class="y">Có</td></tr>
+        <tr><th>Ứng dụng tiếng Việt</th><td class="me y">Có</td><td class="n">Tùy loại</td><td class="y">Có</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="hoi-dap">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Hỏi đáp</span><h2>Những điều bạn thường hỏi trước khi mua</h2></div>
+    <div class="faq">
+      <details><summary>AirSense Pro có thay được máy lọc không khí không?</summary><p>Không. AirSense Pro chỉ đo và cảnh báo. Nhờ số liệu, bạn biết lúc nào cần thông gió hoặc bật máy lọc, thay vì đoán.</p></details>
+      <details><summary>Máy có phải thiết bị y tế không?</summary><p>Không. Đây là thiết bị theo dõi môi trường sống. Nếu bạn hoặc người thân có vấn đề hô hấp, hãy hỏi ý kiến bác sĩ.</p></details>
+      <details><summary>Pin dùng được bao lâu?</summary><p>Lên đến 1 năm, tùy cách sử dụng và tần suất kết nối WiFi.</p></details>
+      <details><summary>Tôi có cần cài đặt phức tạp không?</summary><p>Không. Đặt máy lên bàn, kết nối WiFi qua ứng dụng, vài phút sau là xem được số liệu.</p></details>
+      <details><summary>Chính sách đổi trả và bảo hành thế nào?</summary><p>Bảo hành 12 tháng cho lỗi do nhà sản xuất. Đổi trả trong 7 ngày nếu máy lỗi khi nhận hàng.</p></details>
+      <details><summary>Thanh toán bằng cách nào?</summary><p>Bạn có thể chọn thanh toán khi nhận hàng, chuyển khoản hoặc ví điện tử ở bước thanh toán.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap" style="padding-block:48px">
+    <h2>Biết rõ không khí trong nhà, để sống an lành hơn mỗi ngày</h2>
+    <button class="btn" id="finalBuy" type="button">Đặt mua AirSense Pro</button>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#dau-trang"><svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 29C8 15 17 7 33 6c-.5 15-8 24-21 24z" fill="#3DB45F"/><path d="M4 33c6-4 11 3 17-1s9-2 15-5" stroke="#2D78D0" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><span>AirSense <em>Pro</em></span></a>
+        <p class="muted" style="margin-top:10px;font-size:.92rem">Không khí trong lành – Cuộc sống an lành.</p>
+      </div>
+      <div><h3>Mua sắm</h3><ul><li><a href="#mua-ngay">Sản phẩm</a></li><li><a href="#so-sanh">So sánh</a></li><li><a href="#hoi-dap">Hỏi đáp</a></li></ul></div>
+      <div><h3>Hỗ trợ</h3><ul><li>Hotline: 1900 0000</li><li>Thứ 2 – Thứ 7, 8:00–21:00</li><li>Bảo hành 12 tháng</li></ul></div>
+      <div><h3>Nhận tin và ưu đãi</h3><p class="muted" style="font-size:.9rem">Mẹo giữ không khí sạch, gửi mỗi tháng một lần.</p>
+        <form class="news" id="newsForm" novalidate><input type="email" id="newsMail" placeholder="Email của bạn" aria-label="Email nhận tin"><button class="btn sm" type="submit">Đăng ký</button></form><div class="err" id="newsErr"></div></div>
+    </div>
+    <p class="fine">Trang demo cho bài tập lớn môn Thương mại điện tử. Giá, khuyến mãi, hotline và chính sách trên trang là giả định. Giỏ hàng và thanh toán chỉ là mô phỏng: không thu tiền và không gửi hay lưu thông tin của bạn. Số liệu PM2.5 Hà Nội lấy từ báo chí.</p>
+  </div>
+</footer>
+
+<div class="veil" id="veil"></div>
+
+<aside class="drawer" id="drawer" aria-label="Giỏ hàng" aria-hidden="true">
+  <div class="dh"><h3>Giỏ hàng</h3><button class="icon-btn" id="closeCart" aria-label="Đóng giỏ hàng"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="db" id="cartBody"></div>
+  <div class="df" id="cartFoot"></div>
+</aside>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+  <div class="veil on" id="modalVeil" style="position:absolute"></div>
+  <div class="sheet" id="sheet"></div>
+</div>
+
+<button class="chat-fab" id="chatFab" type="button"><svg class="i"><use href="#i-chat"/></svg>Hỏi trợ lý</button>
+<section class="chat" id="chat" aria-label="Trợ lý AirSense">
+  <div class="chat-h"><div><b>Trợ lý AirSense</b><small>Trả lời tự động, không phải nhân viên</small></div><button id="chatX" aria-label="Đóng trò chuyện"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="msgs" id="msgs" aria-live="polite"></div>
+  <div class="quick" id="quick"></div>
+  <form id="chatForm"><input type="text" id="chatIn" placeholder="Nhập câu hỏi" aria-label="Nhập câu hỏi"><button class="btn sm" type="submit">Gửi</button></form>
+</section>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var fmt=function(n){return new Intl.NumberFormat('vi-VN').format(n)+'đ'};
+  var CAT={
+    p1:{name:'AirSense Pro (1 máy)',price:1290000,img:'img/device.webp'},
+    p2:{name:'AirSense Pro – Combo 2 máy',price:2390000,img:'img/hero.webp'},
+    a1:{name:'Bảo hành mở rộng thêm 12 tháng',price:149000,addon:true},
+    a2:{name:'Cáp USB-C dự phòng 2 m',price:59000,addon:true}
+  };
+  var KEY='airsense-cart-v1', cart=[], coupon=null, lastFocus=null;
+  try{var s=JSON.parse(localStorage.getItem(KEY)||'[]'); if(Array.isArray(s)) cart=s.filter(function(x){return CAT[x.id]&&x.qty>0});}catch(e){}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(cart))}catch(e){}}
+
+  /* toast */
+  var tt; function toast(m){var t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('on')},2400)}
+
+  /* theme */
+  $('#themeBtn').addEventListener('click',function(){
+    var r=document.documentElement, cur=r.getAttribute('data-theme');
+    if(!cur) cur=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+    r.setAttribute('data-theme',cur==='dark'?'light':'dark');
+  });
+  /* menu */
+  var nav=$('#nav'), mb=$('#menuBtn');
+  mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+  $$('#nav a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')})});
+
+  /* gallery */
+  var G=[['img/hero.webp','Máy AirSense Pro và ứng dụng trên điện thoại'],['img/g-sensors.webp','AirSense Pro đo năm chỉ số'],['img/g-size.webp','Kích thước 8,5 × 8,5 cm'],['img/g-dark.webp','Các chỉ số đo và góc nhìn nghiêng'],['img/g-app.webp','Kết nối ứng dụng thông minh'],['img/g-family.webp','Bảo vệ sức khỏe gia đình'],['img/g-design.webp','Thiết kế nhỏ gọn, màn hình LED sắc nét']];
+  var th=$('#thumbs');
+  G.forEach(function(g,i){
+    var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Xem ảnh '+(i+1)+': '+g[1]);
+    b.setAttribute('aria-current',i===0?'true':'false');
+    var im=document.createElement('img');im.src=g[0];im.alt='';im.loading='lazy';b.appendChild(im);
+    b.addEventListener('click',function(){
+      var st=$('#stageImg');st.src=g[0];st.alt=g[1];
+      $$('button',th).forEach(function(x){x.setAttribute('aria-current','false')});b.setAttribute('aria-current','true');
+    });
+    th.appendChild(b);
+  });
+
+  /* buy panel */
+  var qty=1;
+  function qv(){$('#qVal').textContent=qty}
+  $('#qMinus').addEventListener('click',function(){qty=Math.max(1,qty-1);qv()});
+  $('#qPlus').addEventListener('click',function(){qty=Math.min(10,qty+1);qv()});
+  function sku(){return $('input[name=sku]:checked').value}
+  function add(id,n,quiet){
+    var f=cart.filter(function(x){return x.id===id})[0];
+    if(f) f.qty=Math.min(10,f.qty+n); else cart.push({id:id,qty:n});
+    save();render(); if(!quiet) toast('Đã thêm vào giỏ hàng');
+  }
+  $('#addBtn').addEventListener('click',function(){add(sku(),qty)});
+  $('#buyNow').addEventListener('click',function(){add(sku(),qty,true);openCart()});
+  $('#heroBuy').addEventListener('click',function(){$('#mua-ngay').scrollIntoView({behavior:'smooth'})});
+  $('#finalBuy').addEventListener('click',function(){add('p1',1,true);openCart()});
+
+  /* cart */
+  function totals(){
+    var sub=0;cart.forEach(function(x){sub+=CAT[x.id].price*x.qty});
+    var disc=0;
+    if(coupon==='AIR10') disc=Math.round(sub*0.10);
+    if(coupon==='XANH50') disc=Math.min(50000,sub);
+    var after=sub-disc, ship=(after>=1000000||sub===0)?0:30000;
+    return {sub:sub,disc:disc,ship:ship,total:after+ship};
+  }
+  function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}
+  function render(){
+    var n=cart.reduce(function(a,x){return a+x.qty},0), bd=$('#cartCount');
+    bd.textContent=n;bd.hidden=n===0;
+    var body=$('#cartBody'),foot=$('#cartFoot');body.textContent='';foot.textContent='';
+    if(!cart.length){
+      var e=el('div','empty');var ic=el('div','ok');e.appendChild(el('p',null,'Giỏ hàng đang trống.'));
+      var b=el('button','btn sm','Xem sản phẩm');b.type='button';b.addEventListener('click',function(){closeCart();$('#mua-ngay').scrollIntoView({behavior:'smooth'})});e.appendChild(b);body.appendChild(e);return;
+    }
+    cart.forEach(function(x){
+      var p=CAT[x.id], row=el('div','line'), t=el('div','th');
+      if(p.img){var im=document.createElement('img');im.src=p.img;im.alt='';t.appendChild(im)}else{t.innerHTML='<svg class="i"><use href="#i-leaf"/></svg>'}
+      var mid=el('div');mid.appendChild(el('b',null,p.name));
+      var q=el('div','qty');
+      var m=el('button',null,'−');m.type='button';m.setAttribute('aria-label','Giảm số lượng '+p.name);
+      var o=el('output',null,String(x.qty));
+      var pl=el('button',null,'+');pl.type='button';pl.setAttribute('aria-label','Tăng số lượng '+p.name);
+      m.addEventListener('click',function(){x.qty--;if(x.qty<=0)cart=cart.filter(function(c){return c!==x});save();render()});
+      pl.addEventListener('click',function(){x.qty=Math.min(10,x.qty+1);save();render()});
+      q.appendChild(m);q.appendChild(o);q.appendChild(pl);mid.appendChild(q);
+      var right=el('div');right.appendChild(el('div','lp',fmt(p.price*x.qty)));
+      var rm=el('button','rm','Xóa');rm.type='button';rm.addEventListener('click',function(){cart=cart.filter(function(c){return c!==x});save();render()});right.appendChild(rm);
+      row.appendChild(t);row.appendChild(mid);row.appendChild(right);body.appendChild(row);
+    });
+    var ups=el('div','ups');ups.appendChild(el('h4',null,'Mua kèm'));
+    ['a1','a2'].forEach(function(id){
+      if(cart.some(function(c){return c.id===id}))return;
+      var u=el('div','up');var tx=el('span',null,CAT[id].name+' · '+fmt(CAT[id].price));
+      var b=el('button','btn sm','Thêm');b.type='button';b.addEventListener('click',function(){add(id,1,true)});
+      u.appendChild(tx);u.appendChild(b);ups.appendChild(u);
+    });
+    if(ups.children.length>1) body.appendChild(ups);
+
+    var T=totals();
+    var cp=el('div','coupon');var ci=document.createElement('input');ci.type='text';ci.id='cpIn';ci.placeholder='Mã giảm giá (thử AIR10)';ci.setAttribute('aria-label','Mã giảm giá');if(coupon)ci.value=coupon;
+    var cb=el('button','btn sm',coupon?'Bỏ mã':'Áp dụng');cb.type='button';
+    cp.appendChild(ci);cp.appendChild(cb);foot.appendChild(cp);
+    var hint=el('div','hint');foot.appendChild(hint);
+    if(coupon){hint.textContent='Đã áp dụng mã '+coupon;hint.className='hint ok'}
+    cb.addEventListener('click',function(){
+      if(coupon){coupon=null;render();return}
+      var v=ci.value.trim().toUpperCase();
+      if(v==='AIR10'||v==='XANH50'){coupon=v;render();toast('Đã áp dụng mã '+v)}
+      else{hint.textContent='Mã không hợp lệ. Thử AIR10 hoặc XANH50.';hint.className='hint';hint.style.color='var(--danger)'}
+    });
+    function sum(l,v,c){var s=el('div','sum '+(c||''));s.appendChild(el('span',null,l));s.appendChild(el('span',null,v));foot.appendChild(s)}
+    sum('Tạm tính',fmt(T.sub));
+    if(T.disc)sum('Giảm giá','−'+fmt(T.disc));
+    sum('Vận chuyển',T.ship?fmt(T.ship):'Miễn phí');
+    sum('Tổng cộng',fmt(T.total),'total');
+    var ck=el('button','btn','Thanh toán');ck.type='button';ck.addEventListener('click',openCheckout);foot.appendChild(ck);
+  }
+  function openCart(){lastFocus=document.activeElement;$('#drawer').classList.add('on');$('#drawer').setAttribute('aria-hidden','false');$('#veil').classList.add('on');$('#closeCart').focus()}
+  function closeCart(){$('#drawer').classList.remove('on');$('#drawer').setAttribute('aria-hidden','true');$('#veil').classList.remove('on')}
+  $('#cartBtn').addEventListener('click',openCart);
+  $('#closeCart').addEventListener('click',closeCart);
+  $('#veil').addEventListener('click',closeCart);
+
+  /* checkout */
+  var PROV=['Hà Nội','TP. Hồ Chí Minh','Đà Nẵng','Hải Phòng','Cần Thơ','Tỉnh/thành khác'];
+  function openCheckout(){
+    if(!cart.length)return;
+    closeCart();
+    var sh=$('#sheet');sh.textContent='';
+    var h=el('div','sheet-h');var t=el('h3',null,'Thanh toán');t.id='coTitle';h.appendChild(t);
+    var x=el('button','icon-btn');x.type='button';x.setAttribute('aria-label','Đóng');x.innerHTML='<svg class="i"><use href="#i-x"/></svg>';x.addEventListener('click',closeModal);h.appendChild(x);sh.appendChild(h);
+    var co=el('div','co');
+    var f=document.createElement('form');f.noValidate=true;
+    f.innerHTML='<div class="demo-note">Bản demo: đơn hàng không được gửi đi và không thu tiền. Bạn có thể nhập thông tin giả để thử.</div>'+
+    '<div class="two"><div class="field"><label for="fn">Họ và tên</label><input type="text" id="fn" autocomplete="name"><div class="err" data-for="fn"></div></div>'+
+    '<div class="field"><label for="fp">Số điện thoại</label><input type="tel" id="fp" inputmode="tel" autocomplete="tel"><div class="err" data-for="fp"></div></div></div>'+
+    '<div class="two"><div class="field"><label for="fv">Tỉnh/thành phố</label><select id="fv">'+PROV.map(function(p){return '<option>'+p+'</option>'}).join('')+'</select></div>'+
+    '<div class="field"><label for="fe">Email (không bắt buộc)</label><input type="email" id="fe" autocomplete="email"><div class="err" data-for="fe"></div></div></div>'+
+    '<div class="field"><label for="fa">Địa chỉ nhận hàng</label><input type="text" id="fa" autocomplete="street-address"><div class="err" data-for="fa"></div></div>'+
+    '<div class="field"><label for="fnote">Ghi chú</label><textarea id="fnote" rows="2"></textarea></div>'+
+    '<fieldset class="pay"><legend>Phương thức thanh toán</legend>'+
+    '<label class="opt"><input type="radio" name="pay" value="cod" checked><span class="t"><b>Thanh toán khi nhận hàng (COD)</b><span>Kiểm tra hàng rồi trả tiền</span></span></label>'+
+    '<label class="opt"><input type="radio" name="pay" value="bank"><span class="t"><b>Chuyển khoản ngân hàng</b><span>Hiển thị mã QR ở bản chính thức</span></span></label>'+
+    '<label class="opt"><input type="radio" name="pay" value="wallet"><span class="t"><b>Ví điện tử</b><span>MoMo, ZaloPay ở bản chính thức</span></span></label></fieldset>'+
+    '<button class="btn" type="submit">Đặt hàng</button>';
+    co.appendChild(f);
+    var T=totals(),rc=el('div','recap');rc.appendChild(el('h3',null,'Đơn hàng của bạn'));
+    cart.forEach(function(c){var r=el('div','sum');r.appendChild(el('span',null,CAT[c.id].name+' × '+c.qty));r.appendChild(el('span',null,fmt(CAT[c.id].price*c.qty)));rc.appendChild(r)});
+    function rs(l,v,c){var r=el('div','sum '+(c||''));r.appendChild(el('span',null,l));r.appendChild(el('span',null,v));rc.appendChild(r)}
+    rs('Tạm tính',fmt(T.sub));if(T.disc)rs('Giảm giá','−'+fmt(T.disc));rs('Vận chuyển',T.ship?fmt(T.ship):'Miễn phí');rs('Tổng cộng',fmt(T.total),'total');
+    co.appendChild(rc);sh.appendChild(co);
+    f.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var ok=true;function e(id,m){var d=$('.err[data-for='+id+']',f);d.textContent=m||'';if(m)ok=false}
+      var v=function(id){return $('#'+id,f).value.trim()};
+      e('fn',v('fn').length<2?'Vui lòng nhập họ và tên.':'');
+      e('fp',/^(0|\+84)\d{9}$/.test(v('fp').replace(/[\s.]/g,''))?'':'Số điện thoại gồm 10 số, bắt đầu bằng 0.');
+      e('fa',v('fa').length<6?'Vui lòng nhập địa chỉ nhận hàng.':'');
+      e('fe',v('fe')&&!/^\S+@\S+\.\S+$/.test(v('fe'))?'Email chưa đúng định dạng.':'');
+      if(!ok){var first=$('.err:not(:empty)',f);if(first){var inp=$('#'+first.getAttribute('data-for'),f);inp&&inp.focus()}return}
+      done(T,v('fn'),$('input[name=pay]:checked',f).value);
+    });
+    $('#modal').classList.add('on');setTimeout(function(){$('#fn').focus()},50);
+  }
+  function done(T,name,pay){
+    var code='AS'+new Date().toISOString().slice(2,10).replace(/-/g,'')+'-'+Math.floor(1000+Math.random()*9000);
+    var P={cod:'Thanh toán khi nhận hàng',bank:'Chuyển khoản ngân hàng',wallet:'Ví điện tử'};
+    var sh=$('#sheet');sh.textContent='';
+    var d=el('div','done');var ok=el('div','ok');ok.innerHTML='<svg class="i"><use href="#i-check"/></svg>';d.appendChild(ok);
+    d.appendChild(el('h3',null,'Cảm ơn '+name+', đơn hàng mẫu đã được tạo'));
+    d.appendChild(el('div','code',code));
+    d.appendChild(el('p','muted','Tổng thanh toán '+fmt(T.total)+' · '+P[pay]+'. Đây là bản demo nên không có đơn thật nào được gửi đi.'));
+    var b=el('button','btn','Tiếp tục xem trang');b.type='button';b.addEventListener('click',closeModal);d.appendChild(b);sh.appendChild(d);
+    cart=[];coupon=null;save();render();
+  }
+  function closeModal(){$('#modal').classList.remove('on');if(lastFocus&&lastFocus.focus)try{lastFocus.focus()}catch(e){}}
+  $('#modalVeil').addEventListener('click',closeModal);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeModal();closeCart();closeChat()}});
+
+  /* simulator */
+  var NAMES=['Tốt','Trung bình','Kém','Xấu','Rất xấu'],COL=['#3DB45F','#E5C53B','#E8832A','#D6453D','#8E3B6B'],SUB=['Không khí tốt','Chấp nhận được','Không khí kém','Không khí xấu','Rất xấu'];
+  function sim(){
+    var pm=+$('#pm').value,co=+$('#co').value;
+    var pl=pm<=12?0:pm<=35?1:pm<=55?2:pm<=150?3:4;
+    var cl=co<800?0:co<1000?1:co<1500?2:co<2000?3:4;
+    var L=Math.max(pl,cl);
+    $('#pmV').textContent=pm+' µg/m³';$('#coV').textContent=co+' ppm';
+    $('#oPm').textContent=pm;$('#oCo').textContent=co;
+    $('#stTxt').textContent=NAMES[L];$('#stSub').textContent=SUB[L];
+    $('#ring').style.setProperty('--c',COL[L]);
+    $('#mark').style.left='calc('+(Math.min(pm,300)/300*100)+'% - 3px)';
+    var t,d;
+    if(L===0){t='Tình trạng tốt';d='Không khí trong phòng đang tốt. Giữ thói quen thông gió đều đặn.'}
+    else if(L===1){t='Chấp nhận được';d='Chỉ số ở mức trung bình. Người nhạy cảm nên để ý nếu ở lâu trong phòng.'}
+    else if(pl>=cl){t='Bụi mịn đang cao';d='Nên đóng cửa chính hướng ra đường, bật máy lọc không khí nếu có và theo dõi lại sau ít phút.'}
+    else{t='CO₂ đang cao, phòng bị ngột';d='Mở cửa hoặc cửa sổ thông gió vài phút, giảm số người trong phòng nếu có thể.'}
+    if(L>=3&&pl>=cl)d+=' Hạn chế hoạt động mạnh trong nhà và đeo khẩu trang khi ra ngoài.';
+    $('#advT').textContent=t;$('#advD').textContent=d;
+  }
+  $('#pm').addEventListener('input',sim);$('#co').addEventListener('input',sim);sim();
+
+  /* newsletter */
+  $('#newsForm').addEventListener('submit',function(e){
+    e.preventDefault();var v=$('#newsMail').value.trim(),er=$('#newsErr');
+    if(!/^\S+@\S+\.\S+$/.test(v)){er.textContent='Vui lòng nhập email hợp lệ.';return}
+    er.textContent='';$('#newsMail').value='';toast('Bản demo: email chưa được lưu');
+  });
+
+  /* chat */
+  var KB=[
+    {k:['đo','chỉ số','cảm biến','pm','co2','tvoc','đo gì'],a:'AirSense Pro đo 5 chỉ số: bụi mịn PM2.5, CO₂, TVOC, nhiệt độ và độ ẩm. Số liệu hiện trên màn hình LED và trong ứng dụng tiếng Việt.'},
+    {k:['giá','bao nhiêu','khuyến mãi','giảm','mã','combo'],a:'Máy lẻ 1.290.000đ, combo 2 máy 2.390.000đ. Nhập mã AIR10 trong giỏ hàng để giảm thêm 10%. Đơn từ 1.000.000đ được miễn phí vận chuyển.'},
+    {k:['giao','ship','vận chuyển','nhận hàng'],a:'Giao hàng toàn quốc. Miễn phí cho đơn từ 1.000.000đ, dưới mức này phí là 30.000đ.'},
+    {k:['bảo hành','đổi','trả','lỗi'],a:'Bảo hành 12 tháng cho lỗi do nhà sản xuất. Đổi trả trong 7 ngày nếu máy lỗi khi nhận hàng.'},
+    {k:['pin','sạc','điện'],a:'Pin lên đến 1 năm, tùy cách dùng và tần suất kết nối WiFi.'},
+    {k:['y tế','bệnh','hen','hô hấp','chữa','trẻ','em bé'],a:'AirSense Pro không phải thiết bị y tế và không chẩn đoán hay điều trị bệnh. Máy giúp bạn theo dõi môi trường sống. Với vấn đề sức khỏe, hãy hỏi bác sĩ.'},
+    {k:['lọc','máy lọc','thay thế'],a:'AirSense Pro chỉ đo và cảnh báo, không lọc không khí. Số liệu giúp bạn biết lúc nào cần thông gió hoặc bật máy lọc.'},
+    {k:['ứng dụng','app','wifi','điện thoại'],a:'Máy kết nối WiFi với ứng dụng tiếng Việt: xem chỉ số, biểu đồ theo giờ, ngày, tuần, tháng, nhận cảnh báo và gợi ý hành động.'},
+    {k:['thanh toán','cod','chuyển khoản','ví'],a:'Bạn có thể chọn thanh toán khi nhận hàng, chuyển khoản hoặc ví điện tử ở bước thanh toán.'},
+    {k:['kích thước','nhỏ','to','màu'],a:'Máy có kích thước 8,5 × 8,5 cm, màu trắng, đặt vừa bàn học hay đầu giường.'}
+  ];
+  var QUICK=['Máy đo những gì?','Giá và khuyến mãi','Giao hàng','Bảo hành và đổi trả','Có phải thiết bị y tế không?'];
+  var chat=$('#chat'),msgs=$('#msgs'),started=false;
+  function say(t,who){msgs.appendChild(el('div','m '+who,t));msgs.scrollTop=msgs.scrollHeight}
+  function answer(q){
+    var s=q.toLowerCase();
+    for(var i=0;i<KB.length;i++){if(KB[i].k.some(function(k){return s.indexOf(k)>-1}))return KB[i].a}
+    return 'Mình chưa có câu trả lời cho ý này. Bạn thử hỏi về chỉ số đo, giá, giao hàng, bảo hành hoặc ứng dụng nhé.';
+  }
+  function ask(q){say(q,'me');setTimeout(function(){say(answer(q),'bot')},350)}
+  QUICK.forEach(function(q){var b=el('button',null,q);b.type='button';b.addEventListener('click',function(){ask(q)});$('#quick').appendChild(b)});
+  function openChat(){chat.classList.add('on');$('#chatFab').style.display='none';if(!started){started=true;say('Xin chào! Mình là trợ lý tự động của AirSense Pro. Bạn muốn hỏi gì?','bot')}$('#chatIn').focus()}
+  function closeChat(){chat.classList.remove('on');$('#chatFab').style.display=''}
+  $('#chatFab').addEventListener('click',openChat);$('#chatX').addEventListener('click',closeChat);
+  $('#chatForm').addEventListener('submit',function(e){e.preventDefault();var v=$('#chatIn').value.trim();if(!v)return;$('#chatIn').value='';ask(v)});
+
+  render();
+})();
+</script>
+
+</body></html>
